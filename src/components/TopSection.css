@@ -1,0 +1,16 @@
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h1 {
+  color: white;
+}
+button {
+  border-radius: 50px;
+  margin-right: 10px;
+}
+button:hover {
+  background-color: red;
+  color: white;
+}

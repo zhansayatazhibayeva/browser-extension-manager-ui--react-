@@ -1,0 +1,12 @@
+body {
+  background-color: hsl(227, 75%, 14%);
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: start;
+}
+
+.container {
+  width: 1000px;
+  margin-top: 20px;
+}
